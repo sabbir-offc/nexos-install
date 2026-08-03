@@ -198,10 +198,18 @@ take the stick out, switch it on.
 
 The computer asks for the **disk password**. Type it and press Enter.
 
-> This is asked **only on this first start**. After that the computer unlocks
-> itself using its own security chip, and the user will not be asked again. If
-> it keeps asking on every start, tell IT — it means the chip was not used, and
-> that is worth fixing.
+> ### This happens every time, not just today
+>
+> The disk is encrypted, and this password is what unlocks it. It will be asked
+> on **every start**, before the login screen, for as long as the computer is in
+> use. That is normal and does not mean anything went wrong.
+>
+> **So the person using this computer needs the disk password as well as their
+> own.** Give it to them. IT should keep a copy too, so a machine is not lost
+> when somebody forgets it or leaves.
+>
+> **Press `TAB` before typing it.** By default the screen shows the password as
+> you type — `TAB` switches to hidden. Worth doing in an office.
 
 Then a login screen appears. There is no list of names — **type the username**
 you created, press Enter, then the user's password.
@@ -226,8 +234,12 @@ Check these four things:
       somewhere other than this computer
 - [ ] The pendrive is out and back in its case
 
-Then give the person **only their own password**. Not the disk password, not
-the administrator password.
+Then give the person **their own password and the disk password** — they need
+both to start the computer every morning.
+
+**Do not give them the administrator password.** That one is IT's alone, and it
+is the only thing keeping a company machine from being changed by whoever is
+sitting at it.
 
 ---
 
@@ -241,8 +253,8 @@ The pendrive may not be seated properly. Switch off, reseat it, try another USB
 port — the ones on the back of a desktop are more reliable than the front.
 
 **It asks for the disk password every single time it starts.**
-The installation worked and the computer is safe to use. The security chip was
-not used to store the key. Tell IT.
+That is normal — see Step 10. The disk is encrypted and this is how it gets
+unlocked. Nothing is wrong and there is nothing to fix.
 
 **The screen has not changed in over 20 minutes during Step 8.**
 Wait another 10 minutes before doing anything. Interrupting an install part-way
