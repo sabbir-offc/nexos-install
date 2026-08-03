@@ -1,0 +1,237 @@
+# Installing NeX OS
+
+This guide is for the person holding the NeX OS pendrive. You do not need to
+know Linux. Follow the steps in order.
+
+It takes about **20 minutes**, most of which is waiting.
+
+---
+
+## Before you begin
+
+> ### ⚠️ This erases the whole computer
+>
+> Everything on the computer's disk is deleted: Windows, programs, documents,
+> photos, everything. There is no undo and nothing is kept.
+>
+> **If anything on that computer matters to anyone, copy it somewhere else
+> first.** Do not start until you are certain.
+
+### What you need
+
+| | |
+|---|---|
+| The NeX OS pendrive | The one you were given |
+| The computer | Plugged into power, not on battery |
+| Internet | Wi-Fi password, or a network cable |
+| Pen and paper | Yes, really — see below |
+
+### Three passwords you will create
+
+Write these down **on paper** before you start, and keep the paper somewhere
+that is not this computer.
+
+1. **Disk password** — unlocks the encrypted disk.
+2. **Administrator password** — for IT only. The person using this computer
+   should never be told it.
+3. **The user's password** — for the person who will use the computer daily.
+
+> **If you lose the disk password, the computer cannot be recovered.** Not by
+> you, not by IT, not by anyone. The disk is encrypted and there is no back
+> door. This is deliberate — it is why a stolen laptop is not a data breach.
+
+---
+
+## Step 1 — Plug in the pendrive
+
+Put the pendrive into a USB port while the computer is **switched off**.
+
+## Step 2 — Start the computer and choose the pendrive
+
+Press the power button, then **immediately start tapping `F8`** — once a second,
+straight away. If you wait until the manufacturer's logo appears, you have
+already missed it.
+
+A list of drives appears. Choose the one with **USB** in its name. If two USB
+entries are listed, pick the one starting with **UEFI**.
+
+> **If the computer starts Windows instead**, you were too slow. Shut it down
+> completely and try again, tapping from the moment you press power.
+>
+> **If `F8` does nothing**, the key depends on the make. Try these, one per
+> attempt: `Esc`, `F12`, `F9`, `F2`, `Del`. Many machines show the right key for
+> a second on the very first screen.
+
+## Step 3 — Choose "Install NeX OS"
+
+The screen goes black and a short menu appears, with **Install NeX OS** on it.
+
+It is already selected. Press **Enter**.
+
+## Step 4 — You will see an error message. Ignore it.
+
+A couple of lines appear, the second of which says something like:
+
+```
+Error: could not insert "edd": no such device
+```
+
+**This is normal and appears on every computer.** Nothing is wrong and nothing
+has failed. `edd` is a part of Linux that only works on very old machines, so on
+any modern computer it reports that it is not needed — in the bluntest possible
+words.
+
+It clears after a few seconds on its own. Do not switch anything off. Just wait.
+
+## Step 5 — The disk password
+
+You are asked for a passphrase for the encrypted disk.
+
+Type the **disk password** from your paper, then type it again to confirm.
+
+Nothing appears as you type — no dots, no stars, no moving cursor. That is
+normal on Linux and does not mean the keyboard is dead. Type carefully.
+
+## Step 6 — The administrator password — option `3`
+
+A numbered list appears. Press **`3`**, then Enter.
+
+Type the **administrator password** from your paper, twice.
+
+> **Do not skip this step.** If this computer has no administrator password,
+> nobody can ever fix it — not the person using it, and not you. It cannot be
+> added later without reinstalling.
+
+## Step 7 — Create the user — option `4`
+
+Press **`4`**, then Enter.
+
+Enter:
+
+- the **full name** of the person who will use the computer
+- a **username** — lowercase, no spaces (`rahim`, not `Rahim Uddin`)
+- the **user's password** from your paper, twice
+
+> ### ⚠️ If asked "make this user an administrator" — answer **no**
+>
+> On a company computer the user is not the administrator. That is the whole
+> point of it. Ticking this box has already let someone create extra accounts on
+> a machine that was supposed to prevent exactly that.
+>
+> The question is asked by the installer and cannot be removed from it. Newer
+> pendrives undo the damage afterwards, but do not rely on that — answer **no**.
+
+## Step 8 — Press `b` to begin
+
+Back at the numbered list, the bottom line reads something like:
+
+```
+Please make a selection from the above ['b' to begin installation, 'q' to quit]
+```
+
+Press **`b`**, then Enter.
+
+> ### `b` and `c` are not the same
+>
+> This is the easiest thing to get wrong.
+>
+> **`c` means continue.** You use it *inside* a screen — after typing the root
+> password or filling in the user details, press `c` to accept what you typed
+> and go back to the numbered list.
+>
+> **`b` means begin.** It only works on the numbered list itself, and it starts
+> the real installation — the point after which the disk is erased.
+>
+> If pressing `b` does nothing, you are still inside a screen. Press `c` first
+> to get back to the list.
+
+Now wait. The disk is wiped, encrypted and written. **This takes about 10–15
+minutes.** The screen may look frozen for long stretches — leave it alone. Do
+not switch the computer off.
+
+## Step 9 — Take the pendrive out yourself
+
+When it finishes, the computer restarts on its own.
+
+> **The pendrive does not come out by itself.** Pull it out as soon as the
+> screen goes blank, before the computer starts up again.
+
+If you leave it in, the computer starts the **installer** a second time instead
+of the system you just installed — you will find yourself looking at Step 3
+again and thinking something went wrong. Nothing did. Switch the computer off,
+take the stick out, switch it on.
+
+## Step 10 — First start
+
+The computer asks for the **disk password**. Type it and press Enter.
+
+> This is asked **only on this first start**. After that the computer unlocks
+> itself using its own security chip, and the user will not be asked again. If
+> it keeps asking on every start, tell IT — it means the chip was not used, and
+> that is worth fixing.
+
+Then a login screen appears. There is no list of names — **type the username**
+you created, press Enter, then the user's password.
+
+## Step 11 — Connect to Wi-Fi
+
+Click the network icon at the top right, choose the network, type the Wi-Fi
+password.
+
+The computer will download any updates on its own from this point. Nothing
+further is needed from you.
+
+---
+
+## Before you hand the computer over
+
+Check these four things:
+
+- [ ] The user can log in with their own password
+- [ ] Wi-Fi connects and a website opens
+- [ ] You have the disk password and administrator password **on paper**, kept
+      somewhere other than this computer
+- [ ] The pendrive is out and back in its case
+
+Then give the person **only their own password**. Not the disk password, not
+the administrator password.
+
+---
+
+## If something goes wrong
+
+**The computer starts Windows every time.**
+The boot key is not `Esc` on this machine. See the note in Step 2.
+
+**"No bootable device" or a black screen with a message.**
+The pendrive may not be seated properly. Switch off, reseat it, try another USB
+port — the ones on the back of a desktop are more reliable than the front.
+
+**It asks for the disk password every single time it starts.**
+The installation worked and the computer is safe to use. The security chip was
+not used to store the key. Tell IT.
+
+**The screen has not changed in over 20 minutes during Step 8.**
+Wait another 10 minutes before doing anything. Interrupting an install part-way
+leaves a computer that will not start at all. If it is still frozen after 30
+minutes, switch off and start again from Step 1.
+
+**You forgot to write down a password.**
+Stop and start again from Step 1. It costs 20 minutes now. Discovering it later
+costs the whole computer.
+
+---
+
+## What this computer is
+
+NeX OS is built by **NeXbit LTD** for company machines. Some things are
+deliberately different from Windows:
+
+- **The person using it cannot install software.** This is not a fault to be
+  worked around. Ask IT for anything that is needed.
+- **The disk is encrypted.** A stolen or lost machine gives up nothing.
+- **Files cannot be copied onto a pendrive** from the computer. Copying *from* a
+  pendrive onto the computer works normally.
+- **The system updates itself** and tells the user what changed afterwards.
+- **The browser is NeX Browser**, built by NeXbit. It reports nothing about
+  anyone to anybody.
