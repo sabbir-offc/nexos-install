@@ -48,19 +48,30 @@ Put the pendrive into a USB port while the computer is **switched off**.
 
 ## Step 2 — Start the computer and choose the pendrive
 
-Press the power button, then **immediately start tapping `F8`** — once a second,
-straight away. If you wait until the manufacturer's logo appears, you have
-already missed it.
+This takes **two different keys**, one after the other. Do not skip to the
+second one.
 
-A list of drives appears. Choose the one with **USB** in its name. If two USB
-entries are listed, pick the one starting with **UEFI**.
+**First — `Esc`.** Press the power button, then immediately start tapping `Esc`,
+about once a second. Keep tapping. If you wait until the manufacturer's logo
+appears, you have already missed it.
 
-> **If the computer starts Windows instead**, you were too slow. Shut it down
-> completely and try again, tapping from the moment you press power.
+A menu appears on screen. That is the right place.
+
+**Then — `F8`.** From that menu, press `F8` once to open the list of drives.
+
+Choose the entry with **USB** in its name. If two USB entries are listed, pick
+the one starting with **UEFI**.
+
+> **`F8` on its own, straight after power, does not work.** It only does
+> something once the `Esc` menu is up. This catches people out.
 >
-> **If `F8` does nothing**, the key depends on the make. Try these, one per
-> attempt: `Esc`, `F12`, `F9`, `F2`, `Del`. Many machines show the right key for
-> a second on the very first screen.
+> **If the computer starts Windows instead**, you were too slow with `Esc`.
+> Shut it down completely and try again, tapping from the moment you press
+> power.
+>
+> **If `Esc` does nothing at all**, the key depends on the make of computer.
+> Try these one per attempt: `F12`, `F9`, `F2`, `Del`. Many machines show the
+> right key for a second on the very first screen.
 
 ## Step 3 — Choose "Install NeX OS"
 
