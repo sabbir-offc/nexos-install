@@ -109,9 +109,23 @@ A numbered list appears. Press **`3`**, then Enter.
 
 Type the **administrator password** from your paper, twice.
 
+Then press **`c`** to accept it and return to the numbered list.
+
 > **Do not skip this step.** If this computer has no administrator password,
 > nobody can ever fix it — not the person using it, and not you. It cannot be
 > added later without reinstalling.
+
+> ### If it says the password is weak
+>
+> The installer objects to passwords that are too short, too simple, or that
+> contain the username. It then asks you to confirm.
+>
+> **Type `yes` in full** and press Enter. A single `y` is not accepted, which is
+> the point at which most people think it has frozen.
+>
+> But consider not confirming. This password is the only thing standing between
+> anyone holding this computer and administrator control of it. Going back and
+> choosing a longer one takes ten seconds.
 
 ## Step 7 — Create the user — option `4`
 
@@ -131,6 +145,14 @@ Enter:
 >
 > The question is asked by the installer and cannot be removed from it. Newer
 > pendrives undo the damage afterwards, but do not rely on that — answer **no**.
+
+Then press **`c`** to accept it all and return to the numbered list.
+
+> **Do not use the same word for the username and the password**, and do not put
+> the username inside the password. `rahim` / `rahim123` counts. The installer
+> will stop and make you confirm — type `yes` in full, exactly as in Step 6 —
+> but the better answer is a different password. Anyone guessing at this
+> computer tries the username first.
 
 ## Step 8 — Press `b` to begin
 
