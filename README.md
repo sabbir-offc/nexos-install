@@ -229,7 +229,11 @@ further is needed from you.
 Check these four things:
 
 - [ ] The user can log in with their own password
-- [ ] Wi-Fi connects and a website opens
+- [ ] Wi-Fi connects
+- [ ] The browser opens. It will show a **sign-in screen** — that is correct and
+      is not a fault. If the person already has a work account, sign in once and
+      check a website loads. If they do not, tell IT to create one **before**
+      handing the machine over, because there is no other browser on it.
 - [ ] You have the disk password and administrator password **on paper**, kept
       somewhere other than this computer
 - [ ] The pendrive is out and back in its case
@@ -265,6 +269,14 @@ minutes, switch off and start again from Step 1.
 Stop and start again from Step 1. It costs 20 minutes now. Discovering it later
 costs the whole computer.
 
+**You plugged in a pendrive afterwards and nothing happened.**
+That is the policy, not a fault — see the last section. There is no window and no
+message, which is exactly what makes it look broken.
+
+**The browser opens and immediately closes, over and over.**
+IT should run the fix for this; it is a known problem on machines upgraded from
+an older version and it is not something to solve at the desk.
+
 ---
 
 ## What this computer is
@@ -275,8 +287,17 @@ deliberately different from Windows:
 - **The person using it cannot install software.** This is not a fault to be
   worked around. Ask IT for anything that is needed.
 - **The disk is encrypted.** A stolen or lost machine gives up nothing.
-- **Files cannot be copied onto a pendrive** from the computer. Copying *from* a
-  pendrive onto the computer works normally.
+- **Pendrives do not work on this computer at all.** Plug one in and *nothing
+  happens* — no window, no icon, no message. The computer is not broken and the
+  pendrive is not broken. This is the policy: company files should not be able to
+  walk out of the building in somebody's pocket. Keyboards, mice, headsets,
+  webcams, printers and phone chargers are all unaffected — it is only storage.
+  IT can switch it on for one machine when there is a reason.
 - **The system updates itself** and tells the user what changed afterwards.
 - **The browser is NeX Browser**, built by NeXbit. It reports nothing about
-  anyone to anybody.
+  anyone to anybody. **It is the only browser on the computer** — there is no
+  second one to fall back to.
+- **The browser starts locked** and unlocks when the person signs in with their
+  work account. If they have not been given one, that is IT's job and takes a
+  minute. Do not let them sit stuck: there is nothing they can do from their
+  side, and no other browser to use meanwhile.
